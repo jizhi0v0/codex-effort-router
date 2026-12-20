@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+/data/
+/private/
+/artifacts/
+/sessions/
+/index/
+*.sqlite*
+*.db
+*.jsonl
+*.jsonl.zst
+*.log
